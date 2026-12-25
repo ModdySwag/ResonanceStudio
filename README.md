@@ -97,3 +97,7 @@ before using repetitive pulsed tones. Full safety notes are in the manual.
 The application is free software: **GPL-2.0-or-later** (see `COPYING`); the engine is
 **LGPL-2.1-or-later** (see `COPYING.LESSER`). Attribution and provenance are in `NOTICE.txt`.
 Each release ships with its corresponding source.
+
+---
+
+**More from Moddy:** [the whole portfolio — every project and page in one place →](https://moddys.net/portfolio/)
